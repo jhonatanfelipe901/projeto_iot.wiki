@@ -1,1 +1,1 @@
-SensorKx: Sensor de Sala# 
+# SensorKx: Sensor de Sala# 
